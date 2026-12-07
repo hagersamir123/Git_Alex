@@ -2,7 +2,7 @@ Java
 C
 C++
 Android
-Kotlin
+
 Swift
 Network
 iOS
